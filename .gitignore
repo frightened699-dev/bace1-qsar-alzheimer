@@ -1,0 +1,22 @@
+# 데이터
+# data/raw/
+# data/processed/
+
+# 모델
+# outputs/model/
+
+# 세특 및 개인 보고서
+# outputs/reports/student_record_*.md
+# outputs/reports/chemistry_analysis.md
+
+# Python
+__pycache__/
+*.pyc
+# .ipynb_checkpoints/
+
+# 환경
+.env
+
+
+# misc
+.DS_Store
